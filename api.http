@@ -1,0 +1,11 @@
+### Get all products
+GET http://localhost:3000/products
+
+### Create product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "Phone",
+  "price": 500
+}

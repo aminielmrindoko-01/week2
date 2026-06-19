@@ -1,0 +1,24 @@
+### Get all
+GET http://localhost:3000/products
+
+### Get one
+GET http://localhost:3000/products/1
+
+### Create
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "Tablet"
+}
+
+### Update
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "name": "Gaming Laptop"
+}
+
+### Delete
+DELETE http://localhost:3000/products/2
